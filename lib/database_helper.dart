@@ -52,7 +52,7 @@ class DatabaseHelper {
   }
 
  // Mengubah isi laporan berdasarkan id
- static Future<int> ubah(int id, Map<String, Object> data) async {
+ static Future<int> ubah(int id, Map<String, Object?> data) async {
     final db = await database;
     return db.update(
       _tableName,
